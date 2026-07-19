@@ -1,0 +1,18 @@
+# Local run artifacts
+/output/
+
+# Large binaries ship via GitHub Release (see README)
+/runtime/lib/*.so
+/runtime/lib/*.so.*
+/matrix/K
+/matrix/C
+/matrix/M
+
+# Editor / OS junk
+*.swp
+.DS_Store
+__pycache__/
+*.pyc
+
+!/output/
+!/output/.gitkeep
